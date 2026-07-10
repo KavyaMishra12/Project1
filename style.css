@@ -1,0 +1,21 @@
+/* style.css */
+p{
+	font-family:Arial;
+}
+.text-style{
+	color:green;
+	font-size:18px;
+}
+#main-heading{
+	background-color: lightblue;
+	text-align:center;
+}
+table,th,td{
+	border:1px solid rgba(250, 244, 244, 0);
+	border-collapse:collapse;
+	padding:5px;
+}
+.img1{
+	width: 250px;
+	height:150px;
+}
